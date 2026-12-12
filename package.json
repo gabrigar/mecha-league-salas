@@ -1,0 +1,9 @@
+{
+  "name": "mecha-league-salas",
+  "version": "1.0.0",
+  "description": "Servidor de salas para el juego en línea 1 contra 1 de Mecha League '99",
+  "main": "servidor.js",
+  "scripts": { "start": "node servidor.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
